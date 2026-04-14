@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ToneCraft AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-badge">Intent-aware writing assistant</div>
+        <div id="logo">
+          <span id="logo-star" aria-hidden="true">
+            <svg viewBox="0 0 42 42" width="42" height="42" role="img">
+              <defs>
+                <linearGradient id="tc-logo-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#38bdf8" />
+                  <stop offset="100%" stop-color="#f59e0b" />
+                </linearGradient>
+              </defs>
+              <rect
+                x="3"
+                y="3"
+                width="36"
+                height="36"
+                rx="12"
+                fill="none"
+                stroke="url(#tc-logo-grad)"
+                stroke-width="2.6"
+              />
+              <path
+                d="M13 27c2.2-4.6 6-8.8 11-12l3 3c-3.5 4.4-7.8 8.2-12.7 10.7L12 29z"
+                fill="#bae6fd"
+                stroke="#0ea5e9"
+                stroke-width="1.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M24.2 13.7l3.2-2.2 2.9 2.9-2.2 3.2z"
+                fill="#f59e0b"
+                stroke="#fbbf24"
+                stroke-width="0.9"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10 31c2.1-2.4 4.8-3 7.2-1.4 1.1.7 2.6.5 3.5-.3l2.2-2"
+                fill="none"
+                stroke="#cbd5e1"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <div>
+            <div id="logo-name">ToneCraft <em>AI</em></div>
+            <div id="logo-sub">Write with the right tone for the situation</div>
+          </div>
+        </div>
+        <p class="hero-copy">
+          Choose the default mode once, then use ToneCraft AI anywhere you
+          write. The extension adapts feedback for email, reports, chat,
+          academic work, business writing, and AI prompt engineering.
+        </p>
+      </header>
+
+      <main>
+        <section class="card toggle-card">
+          <div>
+            <div class="notice-title">ToneCraft on websites</div>
+            <p class="hint">
+              Enable to show the ToneCraft icon in Gmail, Docs, forms, and text
+              fields. Disable to hide it everywhere.
+            </p>
+          </div>
+          <label
+            class="tc-switch"
+            for="extension-toggle"
+            aria-label="Enable ToneCraft on websites"
+          >
+            <input type="checkbox" id="extension-toggle" />
+            <span class="tc-slider"></span>
+          </label>
+        </section>
+
+        <section class="card how-card">
+          <div class="section-head">
+            <label class="field-label">How to use</label>
+          </div>
+          <ol>
+            <li>Click any text field on a website</li>
+            <li>
+              Look for the <span class="pill">✎</span> button beside the field
+            </li>
+            <li>Open the panel and hit <strong>Analyze Writing</strong></li>
+            <li>
+              Switch between issues, rewrites, and context mode (including
+              Prompt)
+            </li>
+            <li>
+              Use translation inside the panel: Tamil <-> English and Sinhala
+              <-> English
+            </li>
+          </ol>
+        </section>
+
+        <div id="status"></div>
+      </main>
+
+      <footer>
+        <span>Works on Gmail · LinkedIn · Docs · Any form</span>
+      </footer>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
